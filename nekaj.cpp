@@ -132,20 +132,20 @@ void zadatak6()
 	int zagreb_domacin, split_gost, zagreb_gost, split_domacin;
 
 	// Unos rezultata
-	cout << "Unesi golove Zagreba kao domaæina: ";
+	cout << "Unesi golove Zagreba kao domaÃ¦ina: ";
 	cin >> zagreb_domacin;
 	cout << "Unesi golove Splita kao gosta: ";
 	cin >> split_gost;
 	cout << "Unesi golove Zagreba kao gosta: ";
 	cin >> zagreb_gost;
-	cout << "Unesi golove Splita kao domaæina: ";
+	cout << "Unesi golove Splita kao domaÃ¦ina: ";
 	cin >> split_domacin;
 
 	// Ukupni golovi
 	int zagreb_ukupno = zagreb_domacin + zagreb_gost;
 	int split_ukupno = split_gost + split_domacin;
 
-	// Odreðivanje pobjednika
+	// OdreÃ°ivanje pobjednika
 	if (zagreb_ukupno > split_ukupno) {
 		cout << "Zagreb je pobijedio s razlikom od " << zagreb_ukupno - split_ukupno << " golova." << endl;
 	}
@@ -153,15 +153,15 @@ void zadatak6()
 		cout << "Split je pobijedio s razlikom od " << split_ukupno - zagreb_ukupno << " golova." << endl;
 	}
 	else {
-		// Izjednaèeno po ukupnim golovima
+		// IzjednaÃ¨eno po ukupnim golovima
 		if (zagreb_gost > split_gost) {
-			cout << "Zagreb je pobijedio zbog više golova u gostima s razlikom od 0 golova." << endl;
+			cout << "Zagreb je pobijedio zbog viÅ¡e golova u gostima s razlikom od 0 golova." << endl;
 		}
 		else if (split_gost > zagreb_gost) {
-			cout << "Split je pobijedio zbog više golova u gostima s razlikom od 0 golova." << endl;
+			cout << "Split je pobijedio zbog viÅ¡e golova u gostima s razlikom od 0 golova." << endl;
 		}
 		else {
-			cout << "Rezultat je izjednaèen, izvode se jedanaesterci." << endl;
+			cout << "Rezultat je izjednaÃ¨en, izvode se jedanaesterci." << endl;
 		}
 	}
 }
@@ -298,9 +298,31 @@ void zadatak8()
 	}
 }
 
+void zadatak9()
+{
+	int a;
+	cin >> a;
+	if (a % 100 == a % 10)
+	{
+		cout << "ravnoteÅ¾a";
+	}
+	else if (a % 100 < a % 10)
+	{
+		cout << "desni nagib";
+	}
+	else if (a % 100 > a % 10)
+	{
+		cout << "lijevi nagib";
+
+	}
+	return 0;
+}
+
+
 int main()
 {
 	zadatak8();
 	return 0;
 }
+
 
